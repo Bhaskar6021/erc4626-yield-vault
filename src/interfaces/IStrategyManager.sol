@@ -6,5 +6,5 @@ interface IStrategyManager {
 
     function deallocate(uint256 amount) external;
 
-    function totalStrategyAssets() external view returns(uint256);
+    function totalStrategyAssets() external view returns (uint256);
 }
